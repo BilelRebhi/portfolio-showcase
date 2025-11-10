@@ -1,6 +1,7 @@
+<<<<<<< HEAD
 ![Logo](cp.png)
 
-# Amine Portfolio Showcase 💻
+# Bilel Portfolio Showcase 💻
 
 Welcome to **bilel's Portfolio Showcase**!  
 A modern **portfolio website** designed to showcase projects, skills, and personal work using **HTML, CSS, and JavaScript**.  
@@ -73,3 +74,8 @@ Made with ❤️ by ***Bilel Rebhi***
 
 ```bash
 git clone https://github.com/BilelRebhi/portfolio-showcase.git
+=======
+# The README content from GitHub
+>>>>>>> origin/main
+# portfolio-showcase
+>>>>>>> 4c995953762e19effdbe7e9882b8b41ed49c41dc
